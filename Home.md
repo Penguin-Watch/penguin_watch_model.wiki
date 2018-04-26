@@ -13,9 +13,11 @@ num_o2/total
 ```
 
 ### Model:
-* Check convergence/PPO for initial run
 * Fit model without eps_phi term
-* Fit model with covariates
+* Check convergence/PPO
+* Center time covariate?
+* Exponentiate parameters in logit space and interpret as log-odds (probably only exponentiate as a derived qty within the model on final[ish] run; could always exponentiate after model run is finished)
+* Fit model with covariates (center or standardize covariates)
   * Create SIC matrix for each site/year (define time period)
   * Create KRILL matrix for each site/year (define time period)
   * Think about including krill covariate at the site level (average yearly krill caught at each site) as site/year might miss some krill fishing if a narrow time window is specified
