@@ -19,4 +19,4 @@ num_o2/total
   * Create SIC matrix for each site/year (define time period)
   * Create KRILL matrix for each site/year (define time period)
   * Think about including krill covariate at the site level (average yearly krill caught at each site) as site/year might miss some krill fishing if a narrow time window is specified
-  * Create differs buffer ranges for krill (150km, 100km, 50km, 25km)
+  * Create time series of krill fishing using AP shp file
