@@ -2,6 +2,7 @@
 
 ### Data:
 * Find out about full availability of krill data (missing for some periods) - emailed Ron about contacting Aker
+* Check to make sure that all trawls are consistent lengths of time (1 hour or 2 hours or whatever it is) - this is an assumption that is made in `1-process-data.R`
 * Get full penguin watch dataset (classifications in progress)
 * Check with Fiona about nest observations with more than 2 chicks
 ```
